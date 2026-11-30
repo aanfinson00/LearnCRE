@@ -333,7 +333,7 @@ change of ownership. The broker offers four comps.
   Comp 1 is $180k with nothing left to spend. Comp 3 is $150k + $30k = $180k all-in. Two independent trades agreeing on all-in basis is a strong read. $180k − $25k = $155k × 150 keys = $23.25M. Comp 2 is a different business (food and beverage, group demand, different margins and buyers), and a cap rate on trough NOI describes the year, not the value.
 - ◻️ **About $165k per key — the midpoint of Comps 1 and 3.**
   Averages two prices that already agree once you adjust them. It also leaves the subject's own PIP out, so the buyer pays for the renovation twice.
-- ◻️ **About $210k per key — the average of the three per-key comps.**
+- ◻️ **About $213k per key — the average of the three per-key comps.**
   Lets a 400-key full-service hotel pull up the price of a select-service asset. Per-key prices aren't comparable across service levels.
 - ◻️ **Apply Comp 4's 4.0% cap to the subject's NOI — cap rates are cleaner than per-key prices.**
   A cap rate on depressed NOI is meaningless as a pricing multiple. The buyer of Comp 4 was pricing a recovery, not paying 25x earnings.
